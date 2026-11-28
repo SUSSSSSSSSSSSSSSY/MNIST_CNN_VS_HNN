@@ -1,0 +1,7 @@
+{
+  "python": "3.12.10",
+  "torch": "2.15.0+cpu",
+  "pennylane": "0.45.1",
+  "numpy": "2.5.5",
+  "platform": "Windows-10-10.0.19045-SP0"
+}

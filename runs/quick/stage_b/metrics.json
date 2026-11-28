@@ -1,0 +1,8 @@
+{
+  "n_images_per_epoch": 4,
+  "epochs": 1,
+  "M0_before": 0.45,
+  "M0_after": 0.45,
+  "M1_after": 0.45,
+  "seconds": 280.8775444999919
+}

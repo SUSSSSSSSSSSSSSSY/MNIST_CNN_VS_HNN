@@ -1,0 +1,8 @@
+# Local Python environment (rebuild with: pip install -r requirements-hqcnn.txt)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# MNIST files; mnist_nn.py and hqcnn/data.py download them on first use
+data/

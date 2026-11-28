@@ -1,0 +1,24 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 2.13475564066569,
+    "train_accuracy": 0.23133333333333334,
+    "val_loss": 2.006666898727417,
+    "val_accuracy": 0.3499999940395355,
+    "lr_classical": 0.001,
+    "lr_quantum": 0.01,
+    "quantum_grad_norm": 0.05082877289424551,
+    "seconds": 2.9578506000107154
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.9512305523554485,
+    "train_accuracy": 0.3993333333333333,
+    "val_loss": 1.8881994485855103,
+    "val_accuracy": 0.40166667103767395,
+    "lr_classical": 0.00055,
+    "lr_quantum": 0.0055000000000000005,
+    "quantum_grad_norm": 0.05413154738539077,
+    "seconds": 2.8598152000340633
+  }
+]

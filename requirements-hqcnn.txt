@@ -1,0 +1,10 @@
+# HQCNN-MNIST v0.1 (hqcnn/). Install into a Python 3.12 venv:
+#   python -m venv .venv
+#   .venv\Scripts\python.exe -m pip install -r requirements-hqcnn.txt
+numpy==2.5.5
+pennylane==0.45.1
+pennylane_lightning==0.45.0
+pytest==9.2.0
+PyYAML==6.0.3
+scipy==1.18.1
+torch==2.15.0

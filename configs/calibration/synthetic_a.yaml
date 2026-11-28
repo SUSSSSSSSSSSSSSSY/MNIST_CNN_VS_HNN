@@ -1,0 +1,45 @@
+# SYNTHETIC calibration snapshot: illustrative values, NOT measured on any real device.
+# 12-qubit linear coupling map (edges i-(i+1)). Times in seconds.
+# readout_p01 = P(read 1 | prepared 0); readout_p10 = P(read 0 | prepared 1).
+name: synthetic-a
+synthetic: true
+timestamp: '2026-11-19T09:00:00Z'
+n_qubits: 12
+gate_time_1q: 5.0e-08
+gate_time_2q: 3.0e-07
+qubits:
+- {t1: 0.000114, t2: 0.000101, error_1q: 0.000542, readout_p01: 0.011, readout_p10: 0.0221}
+- {t1: 0.000177, t2: 0.000199, error_1q: 0.00061, readout_p01: 0.0144, readout_p10: 0.0474}
+- {t1: 0.000105, t2: 0.000111, error_1q: 0.000795, readout_p01: 0.00805, readout_p10: 0.0387}
+- {t1: 0.00022, t2: 6.94e-05, error_1q: 0.000317, readout_p01: 0.0183, readout_p10: 0.0157}
+- {t1: 0.000136, t2: 0.000161, error_1q: 0.000385, readout_p01: 0.0296, readout_p10: 0.044}
+- {t1: 0.000106, t2: 6.69e-05, error_1q: 0.000382, readout_p01: 0.0245, readout_p10: 0.0293}
+- {t1: 0.00015, t2: 0.000123, error_1q: 0.000722, readout_p01: 0.00797, readout_p10: 0.0366}
+- {t1: 0.00018, t2: 8.73e-05, error_1q: 0.000364, readout_p01: 0.0142, readout_p10: 0.0379}
+- {t1: 0.000105, t2: 0.000175, error_1q: 0.000541, readout_p01: 0.0215, readout_p10: 0.0312}
+- {t1: 0.000207, t2: 6.51e-05, error_1q: 0.00079, readout_p01: 0.0274, readout_p10: 0.0454}
+- {t1: 0.00021, t2: 0.000147, error_1q: 0.00022, readout_p01: 0.06, readout_p10: 0.09}
+- {t1: 0.000229, t2: 6.67e-05, error_1q: 0.000427, readout_p01: 0.00641, readout_p10: 0.0414}
+edges:
+- qubits: [0, 1]
+  error_2q: 0.0115
+- qubits: [1, 2]
+  error_2q: 0.00605
+- qubits: [2, 3]
+  error_2q: 0.03
+- qubits: [3, 4]
+  error_2q: 0.00964
+- qubits: [4, 5]
+  error_2q: 0.00748
+- qubits: [5, 6]
+  error_2q: 0.0075
+- qubits: [6, 7]
+  error_2q: 0.00321
+- qubits: [7, 8]
+  error_2q: 0.00436
+- qubits: [8, 9]
+  error_2q: 0.00668
+- qubits: [9, 10]
+  error_2q: 0.00412
+- qubits: [10, 11]
+  error_2q: 0.0118

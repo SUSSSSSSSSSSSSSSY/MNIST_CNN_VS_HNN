@@ -1,0 +1,104 @@
+name: full
+seed: 0
+output_dir: runs
+data:
+  dir: data
+  split_seed: 0
+  val_size: 6000
+  train_limit: null
+  val_limit: null
+  test_limit: null
+  hw_subset_per_class: 100
+  hw_subset_seed: 1234
+model:
+  n_qubits: 8
+  n_layers: 3
+  entangler: chain
+  reupload: false
+  quantum_init: small
+  encoder_hidden: 32
+  dropout: 0.1
+quantum:
+  device: default.qubit
+  diff_method: backprop
+train:
+  batch_size: 64
+  epochs: 10
+  patience: 3
+  lr_classical: 0.001
+  lr_quantum: 0.01
+  lr_final_factor: 0.1
+  grad_clip: 1.0
+  num_threads: null
+protocol:
+  seeds:
+  - 0
+  - 1
+  - 2
+  variants:
+  - hybrid
+  - B0
+  - B1
+  - B2
+  ablation_seeds:
+  - 0
+  ablations:
+    n_layers:
+    - 1
+    - 2
+    - 3
+    - 5
+    n_qubits:
+    - 4
+    - 6
+    - 8
+    - 10
+    entangler:
+    - chain
+    - ring
+    - all
+    reupload:
+    - false
+    - true
+  reproducibility_check: true
+noise:
+  calibration: configs/calibration/synthetic_a.yaml
+  layout: null
+  channels:
+  - readout
+  - depol_1q
+  - depol_2q
+  - thermal
+  sim_seed: 0
+eval:
+  shots: 1024
+  mitigation:
+  - M0
+  - M1
+  - M2
+  zne_scale_factors:
+  - 1
+  - 3
+  - 5
+  noisy_limit: null
+stage_b:
+  enabled: true
+  images_per_epoch: 100
+  epochs: 1
+  batch_size: 10
+  shots: 1024
+  lr_classical: 0.0001
+  lr_quantum: 0.001
+analysis:
+  enabled: true
+  limit: null
+  per_gate_p:
+  - 0.005
+  - 0.01
+  - 0.02
+  max_layouts: null
+  drift_calibration: configs/calibration/synthetic_b.yaml
+acceptance:
+  noiseless_vs_b0_pp: 0.5
+  noisy_degradation_pp: 2.0
+  reproducibility_pp: 0.1

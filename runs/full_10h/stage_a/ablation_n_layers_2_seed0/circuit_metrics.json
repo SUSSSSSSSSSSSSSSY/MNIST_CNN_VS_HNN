@@ -1,0 +1,12 @@
+{
+  "gate_counts": {
+    "RY": 8,
+    "Rot": 16,
+    "CNOT": 14
+  },
+  "n_1q": 24,
+  "n_2q": 14,
+  "depth": 12,
+  "n_measurements": 8,
+  "n_params": 48
+}

@@ -1,0 +1,69 @@
+[hqcnn 23:14:43] Loading MNIST
+[hqcnn 23:14:44] Stage A: hybrid seed 0
+[hqcnn 23:23:38] Stage A: B0 seed 0
+[hqcnn 23:24:27] Stage A: B1 seed 0
+[hqcnn 23:30:45] Stage A: B2 seed 0
+[hqcnn 23:31:32] Stage A: hybrid seed 1
+[hqcnn 23:40:25] Stage A: B0 seed 1
+[hqcnn 23:41:14] Stage A: B1 seed 1
+[hqcnn 23:47:26] Stage A: B2 seed 1
+[hqcnn 23:48:11] Stage A: hybrid seed 2
+[hqcnn 23:56:51] Stage A: B0 seed 2
+[hqcnn 23:57:40] Stage A: B1 seed 2
+[hqcnn 00:03:49] Stage A: B2 seed 2
+[hqcnn 00:04:34] Stage A ablation: n_layers=1 seed 0
+[hqcnn 00:09:06] Stage A ablation: n_layers=2 seed 0
+[hqcnn 00:15:42] Stage A ablation: n_layers=3 seed 0
+[hqcnn 00:24:21] Stage A ablation: n_layers=5 seed 0
+[hqcnn 00:37:15] Stage A ablation: n_qubits=4 seed 0
+[hqcnn 00:41:05] Stage A ablation: n_qubits=6 seed 0
+[hqcnn 00:46:51] Stage A ablation: n_qubits=8 seed 0
+[hqcnn 00:55:33] Stage A ablation: n_qubits=10 seed 0
+[hqcnn 01:12:01] Stage A ablation: entangler=chain seed 0
+[hqcnn 01:20:42] Stage A ablation: entangler=ring seed 0
+[hqcnn 01:29:31] Stage A ablation: entangler=all seed 0
+[hqcnn 01:41:23] Stage A ablation: reupload=False seed 0
+[hqcnn 01:50:05] Stage A ablation: reupload=True seed 0
+[hqcnn 02:01:34] Stage A: reproducibility re-run of hybrid seed 0
+[hqcnn 02:10:35] Noisy simulation: 500 images, layout [0, 1, 2, 3, 4, 5, 6, 7]
+[hqcnn 02:19:09] Noisy simulation: zero-noise extrapolation (M2)
+[hqcnn 03:31:42] Stage B: epoch 1, images 1-10 of 100 (parameter-shift)
+[hqcnn 03:43:31] Stage B: epoch 1, images 11-20 of 100 (parameter-shift)
+[hqcnn 03:55:29] Stage B: epoch 1, images 21-30 of 100 (parameter-shift)
+[hqcnn 04:07:29] Stage B: epoch 1, images 31-40 of 100 (parameter-shift)
+[hqcnn 04:19:24] Stage B: epoch 1, images 41-50 of 100 (parameter-shift)
+[hqcnn 04:31:28] Stage B: epoch 1, images 51-60 of 100 (parameter-shift)
+[hqcnn 04:43:20] Stage B: epoch 1, images 61-70 of 100 (parameter-shift)
+[hqcnn 04:55:17] Stage B: epoch 1, images 71-80 of 100 (parameter-shift)
+[hqcnn 05:07:41] Stage B: epoch 1, images 81-90 of 100 (parameter-shift)
+[hqcnn 05:19:52] Stage B: epoch 1, images 91-100 of 100 (parameter-shift)
+[hqcnn 05:40:32] Section 9: 200 images
+[hqcnn 05:40:32] Section 9: channel ablation
+[hqcnn 05:50:35] Section 9: per-gate sensitivity, position 0, p = 0.005
+[hqcnn 05:53:50] Section 9: per-gate sensitivity, position 0, p = 0.01
+[hqcnn 05:57:04] Section 9: per-gate sensitivity, position 0, p = 0.02
+[hqcnn 06:00:20] Section 9: per-gate sensitivity, position 1, p = 0.005
+[hqcnn 06:03:35] Section 9: per-gate sensitivity, position 1, p = 0.01
+[hqcnn 06:06:51] Section 9: per-gate sensitivity, position 1, p = 0.02
+[hqcnn 06:10:05] Section 9: per-gate sensitivity, position 2, p = 0.005
+[hqcnn 06:13:20] Section 9: per-gate sensitivity, position 2, p = 0.01
+[hqcnn 06:16:35] Section 9: per-gate sensitivity, position 2, p = 0.02
+[hqcnn 06:19:50] Section 9: per-gate sensitivity, position 3, p = 0.005
+[hqcnn 06:23:04] Section 9: per-gate sensitivity, position 3, p = 0.01
+[hqcnn 06:26:19] Section 9: per-gate sensitivity, position 3, p = 0.02
+[hqcnn 06:29:34] Section 9: per-gate sensitivity, position 4, p = 0.005
+[hqcnn 06:32:49] Section 9: per-gate sensitivity, position 4, p = 0.01
+[hqcnn 06:36:04] Section 9: per-gate sensitivity, position 4, p = 0.02
+[hqcnn 06:39:18] Section 9: per-gate sensitivity, position 5, p = 0.005
+[hqcnn 06:42:33] Section 9: per-gate sensitivity, position 5, p = 0.01
+[hqcnn 06:45:47] Section 9: per-gate sensitivity, position 5, p = 0.02
+[hqcnn 06:49:02] Section 9: per-gate sensitivity, position 6, p = 0.005
+[hqcnn 06:52:17] Section 9: per-gate sensitivity, position 6, p = 0.01
+[hqcnn 06:55:31] Section 9: per-gate sensitivity, position 6, p = 0.02
+[hqcnn 06:58:46] Section 9: layout [0, 1, 2, 3, 4, 5, 6, 7]
+[hqcnn 07:01:57] Section 9: layout [1, 2, 3, 4, 5, 6, 7, 8]
+[hqcnn 07:05:11] Section 9: layout [2, 3, 4, 5, 6, 7, 8, 9]
+[hqcnn 07:08:22] Section 9: layout [3, 4, 5, 6, 7, 8, 9, 10]
+[hqcnn 07:11:32] Section 9: layout [4, 5, 6, 7, 8, 9, 10, 11]
+[hqcnn 07:14:44] Section 9: calibration drift
+[hqcnn 07:23:28] Done in 488.8 min. Report: runs\full_10h\report.md
